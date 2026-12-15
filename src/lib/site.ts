@@ -15,11 +15,10 @@ export const SITE = {
      phone: COMPANY_PROFILE.phone,
      /** E.164 form for schema / tel: links */
      phoneE164: "+18032501030",
+     // Home-based, service-area business: publish city/state only (no street).
      address: {
-          streetAddress: "843 Misty Hollow Trail",
           addressLocality: "Lawrenceville",
           addressRegion: "GA",
-          postalCode: "30045",
           addressCountry: "US",
      },
      booking: COMPANY_PROFILE.calendly,

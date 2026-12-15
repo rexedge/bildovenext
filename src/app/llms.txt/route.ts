@@ -12,7 +12,7 @@ ${SITE.name} is a licensed financial services agency serving clients in all 50 U
 
 ## Who we are
 - Advisor: ${PEOPLE.foluke.name}, ${PEOPLE.foluke.jobTitle}, ${PEOPLE.foluke.licenseText} (${PEOPLE.foluke.url})
-- Location: ${SITE.address.streetAddress}, ${SITE.address.addressLocality}, ${SITE.address.addressRegion} ${SITE.address.postalCode}
+- Location: ${SITE.address.addressLocality}, ${SITE.address.addressRegion} (serves clients nationwide by phone and video)
 - Phone: ${SITE.phoneE164}
 - Email: ${SITE.email}
 - Book a free consultation: ${SITE.booking}
