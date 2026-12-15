@@ -19,6 +19,9 @@ ${SITE.name} is a licensed financial services agency serving clients in all 50 U
 - Email: ${SITE.email}
 - Book a free consultation: ${SITE.booking}
 - YouTube: ${SITE.socials.youtube}
+- Facebook: ${SITE.socials.facebook}
+- Instagram: ${SITE.socials.instagram}
+- LinkedIn (Foluke Oladipo): ${SITE.personLinkedIn}
 
 ## Key pages
 - [About](${SITE.url}/about): who we are and how we work

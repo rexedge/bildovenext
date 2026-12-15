@@ -8,6 +8,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
      ArrowUpRight,
+     Facebook,
+     Instagram,
+     Linkedin,
      Youtube,
      Mail,
      Phone,
@@ -31,8 +34,10 @@ const QUICK_LINKS = [
 ];
 
 // Only real profiles belong here (dead "#" links hurt SEO and trust).
-// Add Facebook / Instagram / LinkedIn URLs to SITE.socials when they exist.
 const SOCIALS = [
+     { Icon: Facebook, href: SITE.socials.facebook, label: "Facebook" },
+     { Icon: Instagram, href: SITE.socials.instagram, label: "Instagram" },
+     { Icon: Linkedin, href: SITE.personLinkedIn, label: "LinkedIn" },
      { Icon: Youtube, href: SITE.socials.youtube, label: "YouTube" },
 ];
 

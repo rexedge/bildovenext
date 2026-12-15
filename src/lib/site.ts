@@ -25,7 +25,11 @@ export const SITE = {
      /** Only real, verified profiles. Add Facebook/Instagram/LinkedIn here. */
      socials: {
           youtube: "https://www.youtube.com/@Bildovefinancialsolutions",
+          facebook: "https://www.facebook.com/bildovefinancialsolutions/",
+          instagram: "https://www.instagram.com/bildovefinancial/",
      },
+     /** Foluke's personal profile: belongs to the Person entity, not the business */
+     personLinkedIn: "https://www.linkedin.com/in/foluke71/",
      youtubeChannelId: "UC6pmPeAgV7p8i-3vpgnhnyQ",
      ogImage: "/opengraph-image.png",
 } as const;
