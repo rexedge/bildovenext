@@ -7,7 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { COMPANY_PROFILE } from "@/utils/const";
+import { COMPANY_PROFILE, TESTIMONIES } from "@/utils/const";
 import { Button } from "./button";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
@@ -17,7 +17,10 @@ const NAV_LINKS = [
      { label: "About", href: "/about" },
      { label: "Services", href: "/services" },
      { label: "Products", href: "/products" },
-     { label: "Testimonials", href: "/testimonials" },
+     { label: "Videos", href: "/videos" },
+     ...(TESTIMONIES.length
+          ? [{ label: "Testimonials", href: "/testimonials" }]
+          : []),
      { label: "Contact", href: "/contact" },
 ];
 

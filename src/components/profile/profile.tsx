@@ -63,7 +63,7 @@ export default function ProfileComponent() {
               />
               <div className="absolute top-4 right-4 inline-flex items-center gap-2 rounded-full bg-background/15 backdrop-blur border border-background/20 px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.2em] text-background">
                 <ShieldCheck className="h-3 w-3" />
-                License #19883154
+                GA Insurance License #3492296
               </div>
             </div>
 

@@ -1,16 +1,14 @@
 "use client";
 
-import { COMPANY_PROFILE } from "@/utils/const";
+import { COMPANY_PROFILE, TESTIMONIES } from "@/utils/const";
+import { SITE } from "@/lib/site";
 import FormatAddress from "@/utils/format-address";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
      ArrowUpRight,
-     Facebook,
-     Instagram,
-     Linkedin,
-     Twitter,
+     Youtube,
      Mail,
      Phone,
      MapPin,
@@ -23,15 +21,18 @@ const QUICK_LINKS = [
      { label: "About Us", href: "/about" },
      { label: "Services", href: "/services" },
      { label: "Products", href: "/products" },
-     { label: "Testimonials", href: "/testimonials" },
+     { label: "Videos", href: "/videos" },
+     ...(TESTIMONIES.length
+          ? [{ label: "Testimonials", href: "/testimonials" }]
+          : []),
+     { label: "Privacy", href: "/privacy" },
      { label: "Contact", href: "/contact" },
 ];
 
+// Only real profiles belong here (dead "#" links hurt SEO and trust).
+// Add Facebook / Instagram / LinkedIn URLs to SITE.socials when they exist.
 const SOCIALS = [
-     { Icon: Facebook, href: "#", label: "Facebook" },
-     { Icon: Twitter, href: "#", label: "Twitter" },
-     { Icon: Instagram, href: "#", label: "Instagram" },
-     { Icon: Linkedin, href: "#", label: "LinkedIn" },
+     { Icon: Youtube, href: SITE.socials.youtube, label: "YouTube" },
 ];
 
 const Footer = () => {
@@ -210,6 +211,8 @@ const Footer = () => {
                                         <a
                                              key={label}
                                              href={href}
+                                             target="_blank"
+                                             rel="noopener noreferrer me"
                                              aria-label={label}
                                              className="group inline-flex h-10 w-10 items-center justify-center rounded-full border border-border/60 bg-card/40 text-muted-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:bg-primary hover:text-primary-foreground"
                                         >

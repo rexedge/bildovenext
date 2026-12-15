@@ -21,7 +21,7 @@ const PROFILE = {
   phone: "+18032501030",
   email: "foluke71@gmail.com",
   url: "https://bildovefinancialservices.com/profile",
-  note: "License #19883154",
+  note: "Georgia Insurance License #3492296",
 };
 
 function buildVCard() {

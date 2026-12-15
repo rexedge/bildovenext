@@ -1,5 +1,7 @@
 /** @format */
 
+import { buildMetadata } from '@/lib/seo';
+
 import Commitment from '@/components/about-page/commitments';
 import Expertise from '@/components/about-page/expertise';
 import Team from '@/components/about-page/team-members';
@@ -11,10 +13,12 @@ import { COMPANY_PROFILE, TEAM_MEMBERS } from '@/utils/const';
 import { Metadata } from 'next';
 import React from 'react';
 
-export const metadata: Metadata = {
-	title: 'About',
-	description: 'About Bildove financial services',
-};
+export const metadata = buildMetadata({
+	title: 'About Us',
+	description:
+		'Meet the licensed financial professionals at Bildove Financial Services, helping families across the U.S. protect income and plan for retirement.',
+	path: '/about',
+});
 
 export default function page() {
 	return (

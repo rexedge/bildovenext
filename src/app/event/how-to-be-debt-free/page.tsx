@@ -72,6 +72,10 @@ const EVENT_DETAILS = {
 export const metadata: Metadata = {
      title: EVENT_DETAILS.metaTitle,
      description: EVENT_DETAILS.metaDesc,
+     alternates: {
+          canonical:
+               "https://www.bildovefinancialservices.com/event/how-to-be-debt-free",
+     },
 };
 
 export default function EventsPage() {
