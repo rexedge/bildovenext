@@ -1,54 +1,49 @@
 import { MetadataRoute } from "next";
+import { VIDEOS } from "@/data/videos";
+import { SITE } from "@/lib/site";
+import { TESTIMONIES } from "@/utils/const";
+
+type Entry = {
+     path: string;
+     priority: number;
+     changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
+     lastModified?: string;
+};
+
+// Real dates beat `new Date()` on every build: update when a page materially changes.
+const PAGES: Entry[] = [
+     { path: "", priority: 1, changeFrequency: "weekly" },
+     { path: "/about", priority: 0.8, changeFrequency: "monthly" },
+     { path: "/services", priority: 0.9, changeFrequency: "monthly" },
+     { path: "/products", priority: 0.9, changeFrequency: "monthly" },
+     { path: "/videos", priority: 0.8, changeFrequency: "weekly" },
+     { path: "/profile", priority: 0.7, changeFrequency: "monthly" },
+     { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
+     {
+          path: "/event/how-to-be-debt-free",
+          priority: 0.6,
+          changeFrequency: "monthly",
+     },
+     { path: "/privacy", priority: 0.2, changeFrequency: "yearly" },
+     // Only listed once real testimonials exist (the page 404s until then)
+     ...(TESTIMONIES.length
+          ? [{ path: "/testimonials", priority: 0.6, changeFrequency: "monthly" as const }]
+          : []),
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
      return [
-          {
-               url: "https://www.bildovefinancialservices.com",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
-          {
-               url: "https://www.bildovefinancialservices.com/about",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
-          {
-               url: "https://www.bildovefinancialservices.com/contact",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
-          {
-               url: "https://www.bildovefinancialservices.com/event",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
-          {
-               url: "https://www.bildovefinancialservices.com/products",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
-          {
-               url: "https://www.bildovefinancialservices.com/services",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
-          {
-               url: "https://www.bildovefinancialservices.com/testimonials",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
-          {
-               url: "https://www.bildovefinancialservices.com/event/how-to-be-debt-free",
-               lastModified: new Date(),
-               changeFrequency: "yearly",
-               priority: 1,
-          },
+          ...PAGES.map((p) => ({
+               url: `${SITE.url}${p.path}`,
+               lastModified: p.lastModified,
+               changeFrequency: p.changeFrequency,
+               priority: p.priority,
+          })),
+          ...VIDEOS.map((v) => ({
+               url: `${SITE.url}/videos/${v.slug}`,
+               lastModified: v.uploadDate,
+               changeFrequency: "monthly" as const,
+               priority: 0.7,
+          })),
      ];
 }

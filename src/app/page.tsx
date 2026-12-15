@@ -3,6 +3,8 @@
 "use client";
 
 import ContactUs from "@/components/home-page/contact-us";
+import FaqSection from "@/components/home-page/faq-section";
+import HowItWorks from "@/components/home-page/how-it-works";
 import { Button } from "@/components/ui/button";
 import {
   COMPANY_PROFILE,
@@ -45,7 +47,7 @@ const MARQUEE_WORDS = [
   "Asset Protection",
 ];
 
-const FEATURED = TESTIMONIES[0];
+const FEATURED = TESTIMONIES[0] as (typeof TESTIMONIES)[number] | undefined;
 
 export default function HomePage() {
   return (
@@ -150,6 +152,7 @@ export default function HomePage() {
                 </Button>
               </motion.div>
 
+              {TESTIMONIES.length > 0 && (
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -157,17 +160,15 @@ export default function HomePage() {
                 className="mt-10 flex items-center gap-4"
               >
                 <div className="flex -space-x-3">
-                  {[
-                    FEATURED.image,
-                    TESTIMONIES[1].image,
-                    TESTIMONIES[2].image,
-                  ].map((src, i) => (
+                  {TESTIMONIES.slice(0, 3)
+                    .filter((t) => t.image)
+                    .map((t, i) => (
                     <div
                       key={i}
                       className="relative h-10 w-10 rounded-full border-2 border-background overflow-hidden ring-1 ring-border"
                     >
                       <Image
-                        src={src}
+                        src={t.image as string}
                         alt=""
                         fill
                         sizes="40px"
@@ -187,6 +188,7 @@ export default function HomePage() {
                   </p>
                 </div>
               </motion.div>
+              )}
             </div>
 
             <motion.div
@@ -519,7 +521,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      <HowItWorks />
+
       {/* ===== FEATURED TESTIMONIAL ===== */}
+      {FEATURED && (
       <section className="relative py-24 md:py-36 overflow-hidden bg-secondary/50">
         <div
           aria-hidden
@@ -536,7 +541,7 @@ export default function HomePage() {
             >
               <div className="relative aspect-square rounded-[2rem] overflow-hidden border border-border shadow-2xl">
                 <Image
-                  src={FEATURED.image}
+                  src={FEATURED.image ?? "/logo.png"}
                   alt={FEATURED.title}
                   fill
                   sizes="(max-width:1024px) 90vw, 40vw"
@@ -583,6 +588,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      )}
+
+      <FaqSection />
 
       {/* ===== FINAL CTA ===== */}
       <section className="relative py-24 md:py-32 bg-secondary/50 text-foreground overflow-hidden">

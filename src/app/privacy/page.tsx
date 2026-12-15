@@ -22,9 +22,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-     title: "Privacy Policy - Bildove Financial Services",
+     title: "Privacy Policy",
      description:
           "How Bildove Financial Services collects, uses, protects, and shares your information. Your privacy is fundamental to how we operate.",
+     alternates: { canonical: "https://www.bildovefinancialservices.com/privacy" },
 };
 
 const LAST_UPDATED = "April 28, 2026";

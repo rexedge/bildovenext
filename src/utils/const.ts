@@ -5,7 +5,7 @@ import { CalculatorIcon, CalendarIcon, UsersIcon } from "./svgs";
 export const COMPANY_PROFILE = {
      name: "Bildove Financial",
      tagline: "Unlocking Your Financial Potential",
-     address: "3300 Hamilton Mill Rd, Ate 102 #426 Buford,GA 30519",
+     address: "843 Misty Hollow Trail, Lawrenceville, GA 30045",
      phone: "+1(803)-250-1030", //18032501030
      email: "bildovefinancial@gmail.com",
      calendly: "https://calendly.com/bildovefinancial/one-one-one",
@@ -63,26 +63,22 @@ export const WELCOME_TEXT = `Welcome to ${COMPANY_PROFILE.name} Solutions, your
 					necessary to navigate the complexities of the financial
 					world.`;
 
-export const TESTIMONIES = [
-     {
-          id: 0,
-          title: `John Smith`,
-          image: `/john.jpg`,
-          description: `"Working with ${COMPANY_PROFILE.name} Solutions was a great experience because they provided exceptional customer service. From the very beginning, they took the time to understand my financial goals and needs, and then tailored their services to meet those specific requirements. The team at ${COMPANY_PROFILE.name} Services was always available to answer my questions and provide guidance throughout the entire process."`,
-     },
-     {
-          id: 1,
-          title: `Alexa Judge`,
-          image: `/alexa.jpg`,
-          description: `"During a tough period, ${COMPANY_PROFILE.name} provided a lifeline. It wasn't just about the money; it was about regaining dignity and hope. Today, I'm more financially stable and able to pay it forward."`,
-     },
-     {
-          id: 2,
-          title: `Emily Bricks`,
-          image: `/emily.jpg`,
-          description: `"${COMPANY_PROFILE.name} Solutions provided excellent customer service by understanding my financial goals and tailoring their services accordingly. Their team was always available to answer my questions and provide guidance."`,
-     },
-];
+export type Testimony = {
+     id: number;
+     /** Client name, used only with their written permission */
+     title: string;
+     /** Photo path in /public, e.g. "/clients/jane.jpg" */
+     image: string;
+     /** The quote, as given by the client */
+     description: string;
+};
+
+/**
+ * Real client testimonials only, each with written permission to publish.
+ * While this list is empty the testimonials section, page, nav link and
+ * hero star-rating all hide automatically. Add entries gradually.
+ */
+export const TESTIMONIES: Testimony[] = [];
 
 export const WHY_CHOOSE_US = [
      {
@@ -288,4 +284,4 @@ export const BUTTON = [
 ];
 
 export const MAP_LOCATION =
-     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3465.9938342847277!2d-95.61365442432094!3d29.690958435232204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640dd98fc971695%3A0x237fb12e3ffcfd4f!2s8015%20Barnes%20Ridge%20Ln%2C%20Houston%2C%20TX%2077072%2C%20USA!5e0!3m2!1sen!2sng!4v1685624248600!5m2!1sen!2sng";
+     "https://www.google.com/maps?q=843+Misty+Hollow+Trail,+Lawrenceville,+GA+30045&output=embed";

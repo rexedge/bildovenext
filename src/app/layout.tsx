@@ -6,7 +6,9 @@ import { Analytics } from "@vercel/analytics/react";
 import NavBar from "@/components/ui/nav-bar";
 import Footer from "@/components/ui/footer";
 import { ThemeProvider } from "@/components/theme-provider";
-import { COMPANY_PROFILE } from "@/utils/const";
+import JsonLd from "@/components/seo/json-ld";
+import { organizationSchema } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -23,17 +25,15 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
      title: {
-          default: `${COMPANY_PROFILE.name} — ${COMPANY_PROFILE.tagline}`,
-          template: `%s | ${COMPANY_PROFILE.name}`,
+          default: `${SITE.name} — ${SITE.tagline}`,
+          template: `%s | ${SITE.name}`,
      },
-     description:
-          "Bildove Financial helps families across the United States protect income, build legacy, and unlock long-term financial freedom with tailored insurance and retirement strategies.",
-     applicationName: "Bildove Financial Services",
+     description: SITE.description,
+     applicationName: SITE.name,
      referrer: "origin-when-cross-origin",
-     metadataBase: new URL("https://www.bildovefinancialservices.com/"),
-     alternates: {
-          canonical: "https://www.bildovefinancialservices.com/",
-     },
+     metadataBase: new URL(SITE.url),
+     // "./" resolves to each page's own URL, so every page is self-canonical.
+     alternates: { canonical: "./" },
      keywords: [
           "financial planning",
           "life insurance",
@@ -46,11 +46,14 @@ export const metadata: Metadata = {
           "Bildove Financial",
      ],
      openGraph: {
-          title: `${COMPANY_PROFILE.name} — ${COMPANY_PROFILE.tagline}`,
+          title: `${SITE.name} — ${SITE.tagline}`,
           description:
                "Tailored financial protection, retirement and legacy planning for families nationwide.",
           type: "website",
+          siteName: SITE.name,
+          url: SITE.url,
      },
+     twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
@@ -65,6 +68,7 @@ export default function RootLayout({
                className={`${inter.variable} ${fraunces.variable}`}
           >
                <body className="min-h-screen bg-background font-sans text-foreground">
+                    <JsonLd data={organizationSchema()} />
                     <ThemeProvider
                          attribute="class"
                          defaultTheme="light"
