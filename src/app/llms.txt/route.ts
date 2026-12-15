@@ -1,3 +1,4 @@
+import { SERVICE_PAGES, servicePageUrl } from "@/data/service-pages";
 import { VIDEOS, videoUrl } from "@/data/videos";
 import { PEOPLE, SITE } from "@/lib/site";
 
@@ -12,7 +13,7 @@ ${SITE.name} is a licensed financial services agency serving clients in all 50 U
 
 ## Who we are
 - Advisor: ${PEOPLE.foluke.name}, ${PEOPLE.foluke.jobTitle}, ${PEOPLE.foluke.licenseText} (${PEOPLE.foluke.url})
-- Location: ${SITE.address.streetAddress}, ${SITE.address.addressLocality}, ${SITE.address.addressRegion} ${SITE.address.postalCode}
+- Location: ${SITE.address.addressLocality}, ${SITE.address.addressRegion} (serves clients nationwide by phone and video)
 - Phone: ${SITE.phoneE164}
 - Email: ${SITE.email}
 - Book a free consultation: ${SITE.booking}
@@ -24,6 +25,9 @@ ${SITE.name} is a licensed financial services agency serving clients in all 50 U
 - [Products](${SITE.url}/products): life insurance and related solutions
 - [Videos](${SITE.url}/videos): plain-English explainers on life insurance and retirement
 - [Contact](${SITE.url}/contact): reach us or book a call
+
+## Service guides
+${SERVICE_PAGES.map((s) => `- [${s.name}](${servicePageUrl(s)}): ${s.metaDescription}`).join("\n")}
 
 ## Videos
 ${VIDEOS.map((v) => `- [${v.title}](${videoUrl(v)}): ${v.description}`).join("\n")}

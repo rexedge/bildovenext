@@ -5,7 +5,8 @@ import { CalculatorIcon, CalendarIcon, UsersIcon } from "./svgs";
 export const COMPANY_PROFILE = {
      name: "Bildove Financial",
      tagline: "Unlocking Your Financial Potential",
-     address: "843 Misty Hollow Trail, Lawrenceville, GA 30045",
+     // City and state only: the street address is a home and is kept private.
+     address: "Lawrenceville, GA",
      phone: "+1(803)-250-1030", //18032501030
      email: "bildovefinancial@gmail.com",
      calendly: "https://calendly.com/bildovefinancial/one-one-one",
@@ -284,4 +285,4 @@ export const BUTTON = [
 ];
 
 export const MAP_LOCATION =
-     "https://www.google.com/maps?q=843+Misty+Hollow+Trail,+Lawrenceville,+GA+30045&output=embed";
+     "https://www.google.com/maps?q=Lawrenceville,+GA&z=10&output=embed";
