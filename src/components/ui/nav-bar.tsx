@@ -18,6 +18,7 @@ const NAV_LINKS = [
      { label: "Services", href: "/services" },
      { label: "Products", href: "/products" },
      { label: "Videos", href: "/videos" },
+     { label: "Blog", href: "/blog" },
      ...(TESTIMONIES.length
           ? [{ label: "Testimonials", href: "/testimonials" }]
           : []),
