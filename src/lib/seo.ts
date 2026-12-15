@@ -91,6 +91,7 @@ export function organizationSchema() {
                     url: PEOPLE.foluke.url,
                     image: PEOPLE.foluke.image,
                     worksFor: { "@id": ORG_ID },
+                    sameAs: [SITE.personLinkedIn],
                     hasCredential: {
                          "@type": "EducationalOccupationalCredential",
                          credentialCategory: "license",
