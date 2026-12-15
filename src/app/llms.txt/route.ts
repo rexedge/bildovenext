@@ -1,4 +1,5 @@
 import { SERVICE_PAGES, servicePageUrl } from "@/data/service-pages";
+import { getAllPosts } from "@/lib/blog";
 import { VIDEOS, videoUrl } from "@/data/videos";
 import { PEOPLE, SITE } from "@/lib/site";
 
@@ -28,6 +29,9 @@ ${SITE.name} is a licensed financial services agency serving clients in all 50 U
 
 ## Service guides
 ${SERVICE_PAGES.map((s) => `- [${s.name}](${servicePageUrl(s)}): ${s.metaDescription}`).join("\n")}
+
+## Blog
+${getAllPosts().map((p) => `- [${p.title}](${SITE.url}/blog/${p.slug}): ${p.description}`).join("\n")}
 
 ## Videos
 ${VIDEOS.map((v) => `- [${v.title}](${videoUrl(v)}): ${v.description}`).join("\n")}

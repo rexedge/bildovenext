@@ -33,7 +33,10 @@ export const metadata: Metadata = {
      referrer: "origin-when-cross-origin",
      metadataBase: new URL(SITE.url),
      // "./" resolves to each page's own URL, so every page is self-canonical.
-     alternates: { canonical: "./" },
+     alternates: {
+          canonical: "./",
+          types: { "application/rss+xml": "/blog/feed.xml" },
+     },
      keywords: [
           "financial planning",
           "life insurance",

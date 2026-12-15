@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { SERVICE_PAGES } from "@/data/service-pages";
+import { getAllPosts } from "@/lib/blog";
 import { VIDEOS } from "@/data/videos";
 import { SITE } from "@/lib/site";
 import { TESTIMONIES } from "@/utils/const";
@@ -18,6 +19,7 @@ const PAGES: Entry[] = [
      { path: "/services", priority: 0.9, changeFrequency: "monthly" },
      { path: "/products", priority: 0.9, changeFrequency: "monthly" },
      { path: "/videos", priority: 0.8, changeFrequency: "weekly" },
+     { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
      { path: "/profile", priority: 0.7, changeFrequency: "monthly" },
      { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
      {
@@ -44,6 +46,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
                url: `${SITE.url}/services/${s.slug}`,
                changeFrequency: "monthly" as const,
                priority: 0.9,
+          })),
+          ...getAllPosts().map((p) => ({
+               url: `${SITE.url}/blog/${p.slug}`,
+               lastModified: p.updated ?? p.date,
+               changeFrequency: "monthly" as const,
+               priority: 0.7,
           })),
           ...VIDEOS.map((v) => ({
                url: `${SITE.url}/videos/${v.slug}`,
