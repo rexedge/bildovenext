@@ -295,6 +295,186 @@ export const SERVICE_PAGES: ServicePage[] = [
                },
           ],
      },
+     {
+          slug: "final-expense-insurance",
+          name: "Final Expense Insurance",
+          metaTitle: "Final Expense Insurance: Funeral & End-of-Life Costs",
+          metaDescription:
+               "Simple, affordable whole life coverage that helps your family pay for funeral and end-of-life costs, so those bills do not land on them. Free, no-obligation consultation.",
+          headline: "Spare your family the final bills.",
+          answer:
+               "Final expense insurance is a small whole life policy designed to pay for funeral, burial and end-of-life costs. The death benefit goes directly to the person you name, who can use it for those bills or anything else they need.",
+          intro:
+               "Funerals and final bills often arrive when a family is least ready for them. A modest, permanent policy can take that weight off the people you love. It can be one of the simplest and most affordable ways to plan ahead.",
+          help: [
+               {
+                    title: "Pays your beneficiary directly",
+                    body: "The benefit goes to the person you name, who decides how to use it. It is commonly used for funeral and burial costs, medical bills, and outstanding debts.",
+               },
+               {
+                    title: "Designed to last your lifetime",
+                    body: "Final expense is typically whole life insurance. As long as premiums are paid, the coverage does not expire, and premiums are generally level.",
+               },
+               {
+                    title: "Simple application",
+                    body: "Many policies are simplified issue, with a few health questions and no medical exam. Some are guaranteed issue, with no health questions, for people who may not qualify elsewhere.",
+               },
+               {
+                    title: "Options for different health situations",
+                    body: "Guaranteed issue policies usually have a waiting period, often two to three years, with a limited benefit if death occurs during it. We explain this clearly before you decide.",
+               },
+               {
+                    title: "Affordable, fixed amounts",
+                    body: "Coverage amounts are modest compared with other life insurance, so premiums are often manageable on a fixed budget.",
+               },
+               {
+                    title: "Peace of mind",
+                    body: "Knowing the cost is covered lets you and your family focus on remembering a life, not paying for it.",
+               },
+          ],
+          scopeNote: {
+               title: "Is final expense right for you?",
+               body: "Final expense is often a good fit for older adults and for anyone who wants to leave a small, certain benefit. It is not a replacement for larger coverage such as income replacement or mortgage protection. Eligibility, age limits, premiums and waiting periods vary by carrier and state.",
+          },
+          steps: [
+               {
+                    title: "Tell us what you want to cover",
+                    body: "Funeral and burial costs, final bills, or a small legacy gift.",
+               },
+               {
+                    title: "Compare simple options",
+                    body: "We show simplified and guaranteed issue choices and the monthly cost of each.",
+               },
+               {
+                    title: "Apply by phone or video",
+                    body: "We help you complete the short application. We can review it with a family member if you like.",
+               },
+          ],
+          bring: [
+               "Your date of birth and a list of current medications, if any",
+               "The name of the person you want as your beneficiary",
+               "Your monthly budget for coverage",
+               "Any existing life insurance or burial plan",
+          ],
+          faqs: [
+               {
+                    q: "What is final expense insurance?",
+                    a: "Final expense insurance is a small whole life policy designed to pay for funeral, burial and end-of-life costs. The death benefit goes to your named beneficiary, who can use it for those costs or any other need.",
+               },
+               {
+                    q: "How much final expense coverage do I need?",
+                    a: "It depends on the type of service you want, any outstanding debts, and what you would like to leave behind. We help you estimate a figure and fit it to your budget.",
+               },
+               {
+                    q: "Do I need a medical exam?",
+                    a: "Usually not. Many policies only ask a few health questions, and guaranteed issue policies ask none, although those typically have a waiting period.",
+               },
+               {
+                    q: "What is a graded or waiting period?",
+                    a: "Some policies pay only a limited benefit, often the premiums paid plus interest, if death occurs in the first two to three years. After that, the full benefit is paid. We explain this before you choose.",
+               },
+               {
+                    q: "Will my premium go up as I age?",
+                    a: "With a typical whole life final expense policy, the premium is level for as long as the policy is in force, though the price of a new policy goes up as you get older.",
+               },
+               {
+                    q: "Can my family use the money for anything?",
+                    a: "Yes. The benefit is paid to your beneficiary, who can use it for funeral costs, medical bills, debts or living expenses.",
+               },
+               {
+                    q: "Is final expense insurance different from life insurance?",
+                    a: "It is a type of life insurance. It uses smaller coverage amounts, usually whole life, aimed at end-of-life costs rather than replacing income.",
+               },
+          ],
+     },
+     {
+          slug: "retirement-planning",
+          name: "Retirement Income Planning",
+          metaTitle: "Retirement Income Planning",
+          metaDescription:
+               "Worried about outliving your savings? Learn how life insurance-based strategies can help supplement retirement income, with a free needs analysis from a licensed professional.",
+          headline: "Plan for the retirement you want.",
+          answer:
+               "Retirement income planning is working out how much income you will need, where it will come from, and how to close any gap. Life insurance cash value, such as in an indexed universal life (IUL) policy, can be one tool to supplement other sources like Social Security, pensions and savings.",
+          intro:
+               "Pensions are rarer, markets move, and people are living longer. A good plan starts with an honest look at what you will need and what you already have, before anyone talks about products.",
+          help: [
+               {
+                    title: "Income gap analysis",
+                    body: "We compare the monthly income you want in retirement with what Social Security, pensions and savings are likely to provide, so you can see the gap clearly.",
+               },
+               {
+                    title: "Supplementing other income",
+                    body: "Cash value in certain permanent policies may be accessed through loans or withdrawals, which some people use to supplement retirement income. Loans and withdrawals reduce the death benefit and can cause a policy to lapse if mishandled.",
+               },
+               {
+                    title: "Protection from market losses",
+                    body: "IUL credits interest based on an index with a floor, so index declines do not directly reduce credited interest, but policy charges and caps still apply.",
+               },
+               {
+                    title: "Tax-advantaged income",
+                    body: "Under current tax law, properly structured policy loans may offer tax advantages. Rules differ by situation, so confirm yours with a tax professional.",
+               },
+               {
+                    title: "Longevity and your spouse",
+                    body: "A plan should work if you live a long life and protect your spouse if you go first. We look at both, together.",
+               },
+               {
+                    title: "Illness protection",
+                    body: "Living benefits can pay while you are alive if you are diagnosed with a qualifying condition, so a health event does not have to drain your retirement savings.",
+               },
+          ],
+          scopeNote: {
+               title: "What this is, and is not",
+               body: "We are licensed insurance professionals. We do not provide investment advice or manage investment accounts, and we do not give tax or legal advice. Life insurance is not an investment, and projections are not guarantees. If another product or advisor would suit you better, we will say so.",
+          },
+          steps: [
+               {
+                    title: "Free retirement review",
+                    body: "We look at your age, income, savings, and the retirement you want.",
+               },
+               {
+                    title: "See the gap and the options",
+                    body: "We show where income may fall short and what strategies could help, including trade-offs and costs.",
+               },
+               {
+                    title: "You decide, we review yearly",
+                    body: "If you proceed, we check in at least once a year as your life and the markets change.",
+               },
+          ],
+          bring: [
+               "Your age and your target retirement age",
+               "Estimates of Social Security, pension and savings, if you have them",
+               "The monthly income you would like in retirement",
+               "Any life insurance you already own",
+          ],
+          faqs: [
+               {
+                    q: "Can life insurance help with retirement income?",
+                    a: "Certain permanent life insurance policies, such as IUL, build cash value that may be accessed through loans or withdrawals, which some people use to supplement retirement income. Suitability depends on your goals, budget and health.",
+               },
+               {
+                    q: "How much income will I need in retirement?",
+                    a: "A common starting point is a percentage of your pre-retirement income, but your own number depends on your lifestyle, healthcare costs and other income sources. A retirement review gives you a specific estimate.",
+               },
+               {
+                    q: "What if I am already close to retirement?",
+                    a: "It is not too late to look at your options, although age and health affect what is available and what it costs. We will tell you honestly whether a strategy still makes sense.",
+               },
+               {
+                    q: "Is this the same as an investment account or 401(k)?",
+                    a: "No. Life insurance is not an investment, and we do not provide investment advice. It can complement, not replace, other savings such as a 401(k) or IRA.",
+               },
+               {
+                    q: "Are the income and growth guaranteed?",
+                    a: "No. Illustrations are projections, not guarantees. Credited interest is subject to caps, participation rates and charges, and policy loans reduce the death benefit.",
+               },
+               {
+                    q: "How often should I review my retirement plan?",
+                    a: "At least once a year, and after major events such as a job change, marriage, divorce, or a change in health.",
+               },
+          ],
+     },
 ];
 
 export const getServicePage = (slug: string) =>
